@@ -1472,6 +1472,15 @@
         "release_date": "2021-06-16"
     },
     {
+        "number": 185,
+        "name": "Daddy's Home",
+        "difficulty": "Novice",
+        "length": "Short",
+        "quest_points": 1,
+        "series": null,
+        "release_date": "2020-08-26"
+    },
+    {
         "number": 146,
         "name": "A Porcine of Interest",
         "difficulty": "Novice",
@@ -1671,7 +1680,7 @@
         "release_date": "2024-09-25"
     },
     {
-        "number": 180,
+        "number": 181,
         "name": "The Blood Moon Rises",
         "difficulty": "Grandmaster",
         "length": "Very Long",
@@ -1695,7 +1704,7 @@
         "release_date": "2025-07-23"
     },
     {
-        "number": 174,
+        "number": 175,
         "name": "Pandemonium",
         "difficulty": "Novice",
         "length": "Short",
@@ -1704,7 +1713,7 @@
         "release_date": "2025-11-19"
     },
     {
-        "number": 175,
+        "number": 176,
         "name": "Prying Times",
         "difficulty": "Intermediate",
         "length": "Short",
@@ -1713,7 +1722,7 @@
         "release_date": "2025-11-19"
     },
     {
-        "number": 176,
+        "number": 177,
         "name": "Current Affairs",
         "difficulty": "Novice",
         "length": "Short",
@@ -1722,7 +1731,7 @@
         "release_date": "2025-11-19"
     },
     {
-        "number": 177,
+        "number": 178,
         "name": "Troubled Tortugans",
         "difficulty": "Experienced",
         "length": "Medium",
@@ -1734,7 +1743,7 @@
         "release_date": "2025-11-19"
     },
     {
-        "number": 179,
+        "number": 180,
         "name": "The Red Reef",
         "difficulty": "Experienced",
         "length": "Medium",
@@ -1764,7 +1773,19 @@
         "release_date": "2025-07-23"
     },
     {
-        "number": 181,
+        "number": 192,
+        "name": "The Graveyard",
+        "difficulty": "Master",
+        "length": "Medium",
+        "quest_points": 3,
+        "series": {
+            "name": "Fremennik",
+            "number": "5"
+        },
+        "release_date": "2026-11-25"
+    },
+    {
+        "number": 182,
         "name": "Fallen From Grace",
         "difficulty": "Experienced",
         "length": "Short",
@@ -1773,7 +1794,7 @@
         "release_date": "2026-07-29"
     },
     {
-        "number": 182,
+        "number": 183,
         "name": "A Ruff Situation",
         "difficulty": "Novice",
         "length": "Short",
@@ -1782,12 +1803,62 @@
         "release_date": "2026-09-08"
     },
     {
-        "number": 183,
+        "number": 184,
         "name": "Crab Quest",
         "difficulty": "Intermediate",
         "length": "Short",
         "quest_points": 1,
         "series": null,
         "release_date": "2026-09-08"
+    },
+    {
+        "number": 187,
+        "name": "The Writing's on the Wall",
+        "difficulty": "Intermediate",
+        "length": "Short",
+        "quest_points": 1,
+        "series": {
+            "name": "Twisted Tales"
+        },
+        "release_date": "2026-11-03"
+    },
+    {
+        "number": 189,
+        "name": "A Shell of a Friend",
+        "difficulty": "Intermediate",
+        "length": "Very Short",
+        "quest_points": 2,
+        "series": null,
+        "release_date": "2026-11-11"
+    },
+    {
+        "number": 188,
+        "name": "The Birds and the Wasps",
+        "difficulty": "Novice",
+        "length": "Short",
+        "quest_points": 1,
+        "series": null,
+        "release_date": "2026-11-11"
+    },
+    {
+        "number": 190,
+        "name": "A New Leaf",
+        "difficulty": "Intermediate",
+        "length": "Short",
+        "quest_points": 2,
+        "series": null,
+        "release_date": "2026-11-18"
+    },
+    {
+        "number": 191,
+        "name": "Rag and Bone Man III",
+        "difficulty": "Experienced",
+        "length": "Medium",
+        "quest_points": 3,
+        "series": {
+            "name": "Rag and Bone Man",
+            "number": "3"
+        },
+        "release_date": "2026-11-18"
     }
 ]

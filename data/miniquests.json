@@ -129,15 +129,6 @@
     },
     {
         "number": null,
-        "name": "Daddy's Home",
-        "difficulty": "Novice",
-        "length": "Short",
-        "quest_points": 0,
-        "series": null,
-        "release_date": "2020-08-26"
-    },
-    {
-        "number": null,
         "name": "The Frozen Door",
         "difficulty": "Master",
         "length": "Short",
