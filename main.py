@@ -28,8 +28,6 @@ QUEST_HELPER_CUSTOM_ORDER = [
     "Balloon transport system to Grand Tree",
     "Balloon transport system to Varrock",
     "Balloon transport system to Castle Wars",
-    "In Search of Knowledge",  # For the ironman order
-    "Hopespear's Will",  # For the ironman order
     "Barbarian Training",
     "Bear Your Soul",
     "The Enchanted Key",
@@ -233,70 +231,6 @@ class Quest:
                         ironman_optimal_quest_order,
                         "Recipe for Disaster: Defeating the Culinaromancer",
                     )
-                case "Stronghold of Security":
-                    # Stronghold of Security is not explicitly part of the ironman wiki order
-                    # It's mentioned during the Romeo & Juliet step, so we put it under it
-                    if self.optimal_ironman_order == -1:
-                        self.optimal_ironman_order = ironman_optimal_quest_order.index(
-                            "Romeo & Juliet"
-                        )
-                        self.ironman_sub_order = 110
-                case "Meat and Greet":
-                    # Meat and Greet is not explicitly part of the ironman wiki order
-                    # We put it under Cabin Fever which is the same order it has in the normal wiki order
-                    if self.optimal_ironman_order == -1:
-                        self.optimal_ironman_order = ironman_optimal_quest_order.index(
-                            "Cabin Fever"
-                        )
-                        self.ironman_sub_order = 110
-                case "Death on the Isle":
-                    # Death on the Isle is not explicitly part of the ironman wiki order
-                    # We put it under The Feud which is the same order it has in the normal wiki order
-                    if self.optimal_ironman_order == -1:
-                        self.optimal_ironman_order = ironman_optimal_quest_order.index(
-                            "The Feud"
-                        )
-                        self.ironman_sub_order = 110
-                case "His Faithful Servants":
-                    # His Faithful Servants is not explicitly part of the ironman wiki order
-                    # We put it under The General's Shadow which is the same order it has in the normal wiki order
-                    if self.optimal_ironman_order == -1:
-                        self.optimal_ironman_order = ironman_optimal_quest_order.index(
-                            "The General's Shadow"
-                        )
-                        self.ironman_sub_order = 110
-                case "Ethically Acquired Antiquities":
-                    # Ethically Acquired Antiquities is not explicitly part of the ironman wiki order
-                    # We put it under Monkey Madness I which is the same order it has in the normal wiki order
-                    if self.optimal_ironman_order == -1:
-                        self.optimal_ironman_order = ironman_optimal_quest_order.index(
-                            "Monkey Madness I"
-                        )
-                        self.ironman_sub_order = 110
-                case "The Curse of Arrav":
-                    # The Curse of Arrav is not explicitly part of the ironman wiki order
-                    # We put it under Dragon Slayer II which is the same order it has in the normal wiki order
-                    if self.optimal_ironman_order == -1:
-                        self.optimal_ironman_order = ironman_optimal_quest_order.index(
-                            "Dragon Slayer II"
-                        )
-                        self.ironman_sub_order = 110
-                case "In Search of Knowledge":
-                    # In Search of Knowledge is not explicitly part of the ironman wiki order
-                    # We put it under Sins of the Father which is the same order it has in the normal wiki order
-                    if self.optimal_ironman_order == -1:
-                        self.optimal_ironman_order = ironman_optimal_quest_order.index(
-                            "The Corsair Curse"
-                        )
-                        self.ironman_sub_order = 110
-                case "Hopespear's Will":
-                    # Hopespear's Will is not explicitly part of the ironman wiki order
-                    # We put it under In Search of Knowledge which is the same order it has in the normal wiki order
-                    if self.optimal_ironman_order == -1:
-                        self.optimal_ironman_order = ironman_optimal_quest_order.index(
-                            "The Corsair Curse"
-                        )
-                        self.ironman_sub_order = 120
 
     def quest_helper_enum_values(self) -> list[str]:
         if self.name in UNIMPLEMENTED_QUESTS:
